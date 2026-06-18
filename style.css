@@ -1,0 +1,21 @@
+/* Estilos Gerais do Aluno */
+
+body {
+    background-color: #e5e7eb; /* Cinza de fundo bem padrão */
+    font-family: sans-serif;
+}
+
+header {
+    background-color: #ffffff;
+    border: 2px solid #000000; /* Borda preta bem marcada */
+}
+
+/* Forçando bordas pretas bem nítidas na tabela inteira */
+table {
+    border: 2px solid #000000 !important;
+}
+
+th, td {
+    border: 1px solid #000000 !important;
+    text-align: center; /* Alinhamento centralizado simples */
+}
